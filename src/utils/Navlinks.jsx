@@ -20,13 +20,13 @@ export const navLinks = [
         last: 'S',
         link: '#videos'
     },
-    {
-        id: 4,
-        first: 'T',
-        title: 'ESTIMONIAL',
-        last: 'S',
-        link: '#testimonials'
-    },
+    // {
+    //     id: 4,
+    //     first: 'T',
+    //     title: 'ESTIMONIAL',
+    //     last: 'S',
+    //     link: '#testimonials'
+    // },
     {
         id: 5,
         first: 'C',

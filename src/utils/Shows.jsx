@@ -41,32 +41,4 @@ export const shows = [
         venueLink: 'https://www.cadieuxcafe.com',
         ticketLink: 2
     },
-    {
-        date: 'September 26 2026 7:30pm',
-        venue: 'The Cadieux Cafe',
-        location: 'Detroit, MI',
-        venueLink: 'https://www.cadieuxcafe.com',
-        ticketLink: 2
-    },
-    {
-        date: 'October 24 2026 8:30pm',
-        venue: 'The Cadieux Cafe',
-        location: 'Detroit, MI',
-        venueLink: 'https://www.cadieuxcafe.com',
-        ticketLink: 2
-    },
-    {
-        date: 'November 28 2026 8:30pm',
-        venue: 'The Cadieux Cafe',
-        location: 'Detroit, MI',
-        venueLink: 'https://www.cadieuxcafe.com',
-        ticketLink: 2
-    },
-    {
-        date: 'December 26 2026 8:30pm',
-        venue: 'The Cadieux Cafe',
-        location: 'Detroit, MI',
-        venueLink: 'https://www.cadieuxcafe.com',
-        ticketLink: 2
-    },
 ]
