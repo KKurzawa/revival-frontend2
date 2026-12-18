@@ -1,48 +1,41 @@
 export const shows = [
     {
-        date: 'January 31 2026 8:30pm',
+        date: 'January 2 2027 8:30pm',
         venue: 'The Cadieux Cafe',
         location: 'Detroit, MI',
         venueLink: 'https://www.cadieuxcafe.com',
         ticketLink: 2
     },
     {
-        date: 'February 28 2026 8:30pm',
+        date: 'February 6 2027 8:30pm',
         venue: 'The Cadieux Cafe',
         location: 'Detroit, MI',
         venueLink: 'https://www.cadieuxcafe.com',
         ticketLink: 2
     },
     {
-        date: 'March 28 2026 8:30pm',
+        date: 'February 20 2027 7:30pm',
+        venue: 'Irish Hills',
+        location: 'Onsted, MI',
+        venueLink: 'https://www.chateauaeronautiquewinery.com/concert-series',
+        ticketLink: 2
+    },
+    {
+        date: 'March 6 2027 8:30pm',
         venue: 'The Cadieux Cafe',
         location: 'Detroit, MI',
         venueLink: 'https://www.cadieuxcafe.com',
         ticketLink: 2
     },
     {
-        date: 'April 11 2026 7pm',
-        venue: 'The Park Theater',
-        location: 'Holland, MI',
-        venueLink: 'https://parktheatreholland.org',
-        ticketLink: 'https://parktheatreholland.ludus.com/embed/index.php?sections=events&widget=1'
-    },
-    {
-        date: 'June 27 2026 7:30pm',
+        date: 'April 3 2027 8:30pm',
         venue: 'The Cadieux Cafe',
         location: 'Detroit, MI',
         venueLink: 'https://www.cadieuxcafe.com',
         ticketLink: 2
     },
     {
-        date: 'July 25 2026 7:30pm',
-        venue: 'The Cadieux Cafe',
-        location: 'Detroit, MI',
-        venueLink: 'https://www.cadieuxcafe.com',
-        ticketLink: 2
-    },
-    {
-        date: 'August 29 2026 7:30pm',
+        date: 'May 1 2027 7:30pm',
         venue: 'The Cadieux Cafe',
         location: 'Detroit, MI',
         venueLink: 'https://www.cadieuxcafe.com',
